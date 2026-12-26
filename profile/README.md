@@ -39,4 +39,4 @@ Projects are analyzed on your PC, and working on your own doesn't need an accoun
 
 meloft works with FL Studio on 64-bit Windows for now. macOS and other DAWs aren't supported yet, and the download isn't open yet.
 
-[Website](https://meloft.app) · [Docs](https://meloft.app/docs/) · [Support](https://meloft.app/support/) · [한국어](https://meloft.app/ko/)
+[Website](https://meloft.app) · [Docs](https://meloft.app/docs/) · [Support](https://meloft.app/support/) · [한국어](https://github.com/meloft-labs/.github/blob/main/profile/README.ko.md)
