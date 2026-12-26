@@ -2,12 +2,10 @@
 <a href="https://meloft.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meloft-labs/.github/main/profile/assets/banner-dark.png">
-    <img alt="meloft: Send the project, not just the stems." src="https://raw.githubusercontent.com/meloft-labs/.github/main/profile/assets/banner-light.png" width="100%">
+    <img alt="meloft: Make music together, even when your setups don't match. The app shows a song's Playlist." src="https://raw.githubusercontent.com/meloft-labs/.github/main/profile/assets/banner-light.png" width="100%">
   </picture>
 </a>
 </p>
-
-**Make music together, even when your setups don't match.**
 
 Two people working on the same song rarely have the same plugins, samples or versions. The project opens, but something is missing or sounds different, so people end up trading stems that are hard to change.
 
